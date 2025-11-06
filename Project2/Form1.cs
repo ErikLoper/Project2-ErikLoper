@@ -106,5 +106,10 @@ namespace Project2
             tbInstructions.Clear();
             tbAddRecipe.Focus();
         }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

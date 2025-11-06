@@ -42,6 +42,16 @@
             btnRemoveRecipe = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
+            // btnRemoveRecipe
+            // 
+            btnRemoveRecipe.Location = new System.Drawing.Point(524, 337);
+            btnRemoveRecipe.Name = "btnRemoveRecipe";
+            btnRemoveRecipe.Size = new System.Drawing.Size(117, 32);
+            btnRemoveRecipe.TabIndex = 4;
+            btnRemoveRecipe.Text = "Remove Recipe";
+            btnRemoveRecipe.UseVisualStyleBackColor = true;
+            btnRemoveRecipe.Click += new System.EventHandler(this.btnRemoveRecipe_Click);
+            // 
             // tbAddRecipe
             // 
             this.tbAddRecipe.Location = new System.Drawing.Point(506, 39);
@@ -78,16 +88,6 @@
             this.btnAddRecipe.UseVisualStyleBackColor = true;
             this.btnAddRecipe.Click += new System.EventHandler(this.btnAddRecipe_Click);
             // 
-            // btnRemoveRecipe
-            // 
-            btnRemoveRecipe.Location = new System.Drawing.Point(524, 337);
-            btnRemoveRecipe.Name = "btnRemoveRecipe";
-            btnRemoveRecipe.Size = new System.Drawing.Size(117, 32);
-            btnRemoveRecipe.TabIndex = 4;
-            btnRemoveRecipe.Text = "Remove Recipe";
-            btnRemoveRecipe.UseVisualStyleBackColor = true;
-            btnRemoveRecipe.Click += new System.EventHandler(this.btnRemoveRecipe_Click);
-            // 
             // tbIngredients
             // 
             this.tbIngredients.Location = new System.Drawing.Point(506, 98);
@@ -117,7 +117,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(396, 98);
+            this.label2.Location = new System.Drawing.Point(394, 101);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(104, 16);
             this.label2.TabIndex = 8;
@@ -126,11 +126,12 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(387, 42);
+            this.label3.Location = new System.Drawing.Point(378, 42);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(122, 16);
             this.label3.TabIndex = 9;
             this.label3.Text = "Add Recipe Name:";
+            this.label3.Click += new System.EventHandler(this.label3_Click);
             // 
             // label4
             // 
