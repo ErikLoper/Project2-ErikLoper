@@ -10,7 +10,7 @@ using System.Windows.Forms;
 
 namespace Project2
 {
-    public partial class Form1 : Form
+    public partial class fProject2 : Form
     {
         // Stores all recipes (OOP object that manages data)
         private readonly RecipeBook _recipeBook = new RecipeBook();
@@ -18,7 +18,7 @@ namespace Project2
         // List that automatically updates the ListBox when changed
         private readonly BindingList<Recipe> _bindingRecipes = new BindingList<Recipe>();
 
-        public Form1()
+        public fProject2()
         {
             InitializeComponent();
 
@@ -108,6 +108,11 @@ namespace Project2
         }
 
         private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void Form1_Load(object sender, EventArgs e)
         {
 
         }

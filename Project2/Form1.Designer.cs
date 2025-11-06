@@ -1,6 +1,6 @@
 ﻿namespace Project2
 {
-    partial class Form1
+    partial class fProject2
     {
         /// <summary>
         /// Required designer variable.
@@ -117,7 +117,7 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(394, 101);
+            this.label2.Location = new System.Drawing.Point(387, 98);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(104, 16);
             this.label2.TabIndex = 8;
@@ -126,7 +126,7 @@
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(378, 42);
+            this.label3.Location = new System.Drawing.Point(367, 39);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(122, 16);
             this.label3.TabIndex = 9;
@@ -136,13 +136,13 @@
             // label4
             // 
             this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(349, 197);
+            this.label4.Location = new System.Drawing.Point(340, 197);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(151, 16);
             this.label4.TabIndex = 10;
             this.label4.Text = "Add Recipe Instructions:";
             // 
-            // Form1
+            // fProject2
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -158,8 +158,9 @@
             this.Controls.Add(this.lbRecipes);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.tbAddRecipe);
-            this.Name = "Form1";
-            this.Text = "v";
+            this.Name = "fProject2";
+            this.Text = "Recipe Book";
+            this.Load += new System.EventHandler(this.Form1_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
